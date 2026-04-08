@@ -10,7 +10,7 @@ Check out the [Suggestion Box](https://whispermeter.com/feedback/housekidev) and
 
 You can also look at the [Development Board](https://trello.com/b/gkn3qGlL/houseki-development), and you can see if your suggestion is being worked on or not!
 
-![The Stuffs](https://cdn.modrinth.com/data/cached_images/5a28e411ac7dc7cd8b66559befd9e663b7a03e8c.png)
+<img width="1275" height="1094" alt="The Stuffs" src="https://github.com/user-attachments/assets/f6ac4e37-2cd6-46e7-aed8-16db7e51d4bd" />
 
 
 This mod requires the [Fabric API](https://modrinth.com/mod/fabric-api) to work!
