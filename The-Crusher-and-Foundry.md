@@ -22,6 +22,8 @@ The Crusher is fully compatible with REI in 1.21.1 and 1.21.11 only right now, a
 
 # Foundry
 
+<img width="100" height="100" alt="foundry_front" src="https://github.com/user-attachments/assets/1e4632d6-fe17-48f5-bbfd-7a9a25801123" />
+
 The Foundry melts certain metals and then pours them into casts to produce tools and armor components.
 
 At the moment, the Foundry only melts Steel Ingots and Meteoric Iron Ingots. 
