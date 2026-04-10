@@ -40,3 +40,4 @@ Once you have some molten metals in the fluid tank, you can then place your chos
 
 https://github.com/user-attachments/assets/e9be7236-777f-47dd-8474-f521904bc19b
 
+Foundry texture was made by Petal, aka MiffenKop! Thank you!
