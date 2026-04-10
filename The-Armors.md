@@ -1,7 +1,7 @@
 In Houseki, almost all armors have a full set effect. Meaning if you wear a full set of, for instance, Rainbow Pyrite armor, then you will receive an effect based on the real-life effects/meanings and the such.
 ***
 
-# Pinku
+# 🛡 Pinku
 
 Pinku armor is crafted through the Smithing Table with a Pinku Upgrade template. Pinku is an upgrade of Netherite.
 
@@ -24,7 +24,7 @@ Pinku also includes armor for Horses and Nautiluses
 When you collect a full set of Pinku armor, it will grant you the "Pink Power!" advancement.
 ***
 
-# Rainbow Pyrite
+# 🛡 Rainbow Pyrite
 
 Rainbow Pyrite armor is crafted the traditional way in a Crafting Table. 
 
@@ -47,7 +47,7 @@ Rainbow Pyrite also includes armor for Horses and Nautiluses
 When you can collect a full set of Rainbow Pyrite armor, you will be granted the "Fools Gold" advancement based on the real life nick-name for the metal. 
 ***
 
-# Tungsten
+# 🛡 Tungsten
 
 Tungsten armor is crafted the traditional way in a Crafting Table. 
 
@@ -72,7 +72,7 @@ Tungsten also includes armor for Horses and Nautiluses.
 Collecting a full set of Tungsten armor will grant you the "Tough Stuff" advancement.
 ***
 
-# Aluminum
+# 🛡 Aluminum
 
 Aluminum armor is crafted the traditional way in a Crafting Table.
 
@@ -95,7 +95,7 @@ Aluminum also comes with armor for Horses and Nautiluses.
 Collecting a full set of Aluminum armor will grant you the "Aluminum or Aluminium?" advancement. This is based on the ever-going war between the US and pretty much the rest of the world on how it is really pronounced.
 ***
 
-# Sapphire
+# 🛡 Sapphire
 
 Sapphire armor is crafted the traditional way in a Crafting Table
 
@@ -118,7 +118,7 @@ Sapphire also comes with armor for Horses and Nautiluses.
 Collecting a full set of Sapphire armor will grant you the "The Stone of Wisdom" advancement. This is based on the real-world fact that Sapphire, among other things, is mainly known as the stone of wisdom. 
 ***
 
-# Nephrite
+# 🛡 Nephrite
 
 Nephrite armor is crafted the traditional way in a Crafting Table.
 
@@ -141,7 +141,7 @@ Nephrite also comes with armor for Horses and Nautiluses.
 Collecting a full set of Nephrite armor grants you the "B.C. Jade" advancement. This is based on the real-world fact that Nephrite was used heavily in the B.C. times, and Nephrite also goes by one of its many synonyms, B.C. Jade.
 ***
 
-# Jadeite
+# 🛡 Jadeite
 
 Jadeite armor is crafted the traditional way in a Crafting Table.
 
@@ -164,7 +164,7 @@ Jadeite also comes with armor for Horses and Nautiluses.
 Collecting a full set of Jadeite armor will grant you the "Stone of the Side" advancement. This is based on the real-world fact that it received its name, "piedra de ijada" ("stone of the side"), because of its past beliefs to cure the kidneys when placed on the side. 
 ***
 
-# Platinum
+# 🛡 Platinum
 
 Platinum armor is crafted the traditional way in a Crafting Table.
 
@@ -187,7 +187,7 @@ Platinum also comes with armor for Horses and Nautiluses.
 Collecting a full set of Platinum armor will grant you the "The Platinum Age" advancement. This is based on the real-world "Platinum Age" in Spain in 1786.
 ***
 
-# Cast Steel
+# 🛡 Cast Steel
 
 Cast Steel armor is crafted in the Foundry using the armor casts to cast steel into, creating the armor.
 
@@ -210,7 +210,7 @@ Cast Steel also comes with armor for Horses and Nautiluses.
 Collecting a full set of Cast Steel Armor will grant you the "Steel But Stronger" advancement. Based on, well, the obvious. 
 ***
 
-# Meteoric Iron
+# 🛡 Meteoric Iron
 
 Meteoric Iron armor is crafted in the Foundry using the armor casts to cast meteoric iron into, creating the armor.
 
