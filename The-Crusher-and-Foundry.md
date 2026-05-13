@@ -28,6 +28,8 @@ The Foundry melts certain metals and then pours them into casts to produce tools
 
 At the moment, the Foundry only melts Steel Ingots and Meteoric Iron Ingots. 
 
+<img width="233" height="109" alt="Foundry Recipe" src="https://github.com/user-attachments/assets/7263b14f-c363-4b09-8e35-f54327f52cd1" />
+
 You can place one of the ingots in the first input slot or the melting slot to melt it into the middle fluid tank.
 
 <img width="1032" height="320" alt="2026-04-08_20 31 28" src="https://github.com/user-attachments/assets/7eebc307-de61-4896-96e7-599611ca0c7d" />
