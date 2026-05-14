@@ -141,7 +141,7 @@ Meteoric iron is a naturally occurring iron-nickel alloy found in meteorites, fo
 
 Meteoric Iron is found in meteorite structures found in the overworld.
 
-Blasting Meteoric Iron gives you Meteoric Iron. Which you can then use in a few ways.
+Blasting Meteoric Iron gives you Meteoric Iron Ingots, which you can then use in a few ways.
 
 You can make Meteoric Iron Ingot, tools, and armor from casting Meteoric Iron in a Foundry.
 
