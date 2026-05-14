@@ -158,6 +158,4 @@ Sugilite's main use is to be used as a trim that gives special effects to the we
 <img width="100" height="100" alt="bismuth" src="https://github.com/user-attachments/assets/3dd02978-a2c6-4690-bf16-8f84a0e05a7d" />
 
 Bismuth's main use is to be used as a trim that gives special effects to the wearer.
-
-Bismuth has a 3% chance to be a secondary output from crushing Copper Ingots.
 ***
