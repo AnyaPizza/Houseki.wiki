@@ -107,8 +107,6 @@ Steel is an alloy of iron and carbon that demonstrates improved mechanical prope
 Steel in-game is obtained by blasting Crude Iron in a Blast Furnace.
 
 Steel can be placed in the Foundry to be melted down and cast into Cast Steel Tools and Armor.
-
-Steel is around the same as Diamond.
 ***
 
 # ⚙️ Cast Steel
