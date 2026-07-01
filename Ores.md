@@ -143,20 +143,6 @@ You can crush Copper Ingots in the Crusher to get Platinum Nuggets. 9 Nuggets wi
 Platinum Ore can be crushed in a Crusher to get Platinum.
 ***
 
-# ⛏ Sulfur Ore
-
-![Sulfur Ore](https://cdn.modrinth.com/data/cached_images/55c2c9a98923fa43bd58f0ae651a1b6b770fc3f5.png)
-![Blackstone Sulfur Ore](https://cdn.modrinth.com/data/cached_images/77df8e16b388b102528376c90507d0dc398605ed.png)
-
-Sulfur is the tenth most abundant element by mass in the universe and the fifth most common on Earth. Sulfur was known in ancient times, being mentioned for its uses in ancient India, ancient Greece, China, and ancient Egypt. Sulfur is an essential element for all life, almost always in the form of organosulfur compounds or metal sulfides.
-
-### 🔍 Where to find
-In the real world, Sulfur is extremely abundant. Naturally, Sulfur is created inside massive stars, at a depth where the temperature exceeds 2.5 billion kelvin, by the fusion of one nucleus of silicon plus one nucleus of helium. On Earth, Sulfur can be found near hot springs and volcanic regions in many parts of the world, especially along the Pacific Ring of Fire; such volcanic deposits are mined in Indonesia, Chile, and Japan.
-
-In-game, Sulfur is found in the Nether in Netherrack and Blackstone. Blackstone Sulfur only spawns in Basalt Deltas.
-Can be found in various loot chests.
-***
-
 # ⛏ Bismuth Ore
 
 <img width="100" height="100" alt="bismuth_ore" src="https://github.com/user-attachments/assets/a04fcec3-ba22-41d5-9f13-9c09c711d7f6" />
