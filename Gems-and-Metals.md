@@ -82,9 +82,10 @@ Aluminum is around the same as Iron.
 You can crush Copper Ingots to get Platinum Nuggets. 9 Nuggets in a crafting bench make 1 Platinum.
 ***
 
-# 💎 Sulfur
+# ⚙️ Sulfur Powder
 <img width="100" height="100" alt="sulfur" src="https://github.com/user-attachments/assets/58604efc-1860-4cb8-b911-485ea4a949d4" />
 
+Sulfur Powder can be obtained by crushing Sulfur.
 Sulfur is a nice alternative to coal. It can be used as a Fuel Source and to craft torches.
 Sulfur can replace gunpowder in crafting TNT.
 ***
