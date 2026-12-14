@@ -4,7 +4,7 @@ Welcome to the Houseki wiki! Here will be a guide to everything you need to know
 Houseki features lots of new ores, tools, and armors with full armor effects and trim effects! 
 ***
 ## Don't see the things you want in the mod?
-Check out the [Suggestion Box](https://whispermeter.com/feedback/housekidev) and suggest what you want! Or just leave feedback, up to you!
+Check out the [Suggestion Form](https://forms.gle/ertmdCCCokJytx5M6) and suggest what you want! Or just leave feedback, up to you!
 
 **!!Remember, your suggestion must be a real thing and have real uses!!**
 
