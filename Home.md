@@ -13,4 +13,4 @@ You can also look at the [Development Board](https://trello.com/b/gkn3qGlL/house
 <img width="2256" height="2054" alt="2026-06-30_20 29 56" src="https://github.com/user-attachments/assets/8581bcb1-c7c4-4d45-b312-4a287d14f7ad" />
 
 
-This mod requires the [Fabric API](https://modrinth.com/mod/fabric-api) to work!
+If you are using the Fabric version, then you'll need [Fabric API](https://modrinth.com/mod/fabric-api) to work!
