@@ -130,13 +130,14 @@ Jadeite can be found in various loot chests.
 
 ![Platinum Ore](https://cdn.modrinth.com/data/cached_images/7695f5c48b5e6c93d4c3174d5c81c9a025c21ef4.png)
 ![Deepslate Platinum Ore](https://cdn.modrinth.com/data/cached_images/594443c622f651e75ae9cc51bcdc26602ae2d7a8.png)
+![Netherrack Platinum Ore](https://files.catbox.moe/tzut7k.png)
 
 Platinum is a lustrous, ductile, and malleable, silver-white metal. Platinum is more ductile than gold, silver, or copper, thus being the most ductile of pure metals. Platinum is an extremely rare metal on Earth.
 
 ### 🔍 Where to find
 In the real world, Platinum is usually found chemically uncombined as Native Platinum. Platinum can also be found in Nickel and Copper deposits. Platinum exists in somewhat higher quantities on the Moon and in meteorites.
 
-In-game Platinum can be found in Copper veins in deepslate and stone layers, various loot chests, and meteorite structures.
+In-game Platinum can be found in Copper veins in deepslate and stone layers, various loot chests, meteorite structures, and the Nether.
 
 You can crush Copper Ingots in the Crusher to get Platinum Nuggets. 9 Nuggets will create a single Platinum.
 
